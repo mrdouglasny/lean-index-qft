@@ -1,60 +1,60 @@
 # Lean Index Statistics
 
-**340,626 topic-matched declarations** across **138 repositories**
-(809,869 total declarations scanned from 163 repos)
+**249,510 topic-matched declarations** across **153 repositories**
+(719,331 total declarations scanned from 182 repos)
 
 ## By Topic
 
 | Topic                          |    Matches |
 |--------------------------------|------------|
-| spectral-theory                |    154,226 |
-| measure-theory                 |     48,257 |
-| functional-analysis            |     45,661 |
-| quantum-field-theory           |     39,098 |
-| probability-theory             |     22,567 |
-| topological-groups             |     16,416 |
-| distributions-schwartz         |      7,750 |
-| operator-algebras              |      6,651 |
+| spectral-theory                |     55,947 |
+| functional-analysis            |     49,179 |
+| measure-theory                 |     47,495 |
+| quantum-field-theory           |     39,767 |
+| probability-theory             |     23,748 |
+| topological-groups             |     16,846 |
+| operator-algebras              |      8,517 |
+| distributions-schwartz         |      8,011 |
 
 ## By Kind (topic-matched only)
 
 | Kind            |      Count |
 |-----------------|------------|
-| theorem         |    191,695 |
-| def             |     80,309 |
-| lemma           |     22,660 |
-| instance        |      5,805 |
-| abbrev          |      4,656 |
-| structure       |      2,947 |
-| ctor            |        545 |
-| class           |        360 |
-| inductive       |        208 |
+| theorem         |    144,683 |
+| def             |     37,267 |
+| lemma           |     23,537 |
+| instance        |      5,901 |
+| abbrev          |      2,735 |
+| structure       |      2,620 |
+| ctor            |        547 |
+| class           |        364 |
+| inductive       |        210 |
 | opaque          |          1 |
 
 ## Top Repositories (by topic matches)
 
 | Repository                          |    Matched |      Total |
 |-------------------------------------|------------|------------|
-| lonely-runner-five-speed            |     97,218 |     97,419 |
-| mathlib4                            |     60,106 |     60,106 |
+| mathlib4                            |     60,248 |     60,248 |
 | info-geometry-lean                  |     49,060 |    336,730 |
 | EulerDipoleEigenvalues              |     23,369 |     23,407 |
-| PhysLean                            |     11,438 |     27,496 |
-| QICLean                             |      8,270 |     25,898 |
+| PhysLean                            |     11,684 |     28,091 |
+| QICLean                             |      9,329 |     30,032 |
 | banach-space-thesis.github.io       |      8,027 |     32,870 |
 | spectral-radius-upper-tail-lean     |      5,380 |      5,380 |
 | single-spectrum-lean                |      3,839 |      3,840 |
-| problib                             |      3,111 |      5,119 |
 | OSreconstruction                    |      2,776 |     10,817 |
+| dufetelle-math                      |      2,752 |      8,810 |
+| microtransitive-banach-spaces-are-h |      2,021 |      2,021 |
 | ProbabilityApproximation            |      1,750 |      1,770 |
 | gaussian-field                      |      1,747 |      1,880 |
-| lonely-runner-four-speed            |      1,620 |      1,624 |
 | SpinGlass                           |      1,511 |      3,057 |
+| close-separable-cstar-algebras-lean |      1,477 |      1,477 |
 | lean-ridgelet                       |      1,446 |      2,723 |
 | lean4-banach-probability            |      1,383 |      1,434 |
 | BrownianMotion                      |      1,300 |      1,719 |
 | proofs                              |      1,272 |     10,198 |
-| Absence-of-eigenvalues-at-weak-coup |      1,142 |      8,508 |
+| Absence-of-eigenvalues-at-weak-coup |      1,114 |      8,176 |
 | asymptotic-spectrum-distance        |      1,065 |      2,802 |
 | anderson-ac-lean4                   |      1,059 |      8,933 |
 | rmt-foundations-lean                |        973 |      5,893 |
@@ -65,13 +65,13 @@
 | mini-measure-probability-integratio |        838 |      1,209 |
 | uv-lean                             |        794 |      2,691 |
 | The-Geometry-of-Banach-space-operat |        665 |      1,829 |
-| ... and 108 more |  |  |
+| ... and 123 more |  |  |
 
 ## Last Update
 
-- **When**: 2026-11-30T07:41:03.133642+00:00
-- **Repos checked**: 163
-- **Repos updated**: 164
-- **New declarations**: 749763
+- **When**: 2026-12-07T07:49:58.194645+00:00
+- **Repos checked**: 182
+- **Repos updated**: 183
+- **New declarations**: 659083
 - **Removed declarations**: 0
-- **Summary**: Checked 163 repos, updated 164, +749763 -0 declarations, 1 errors
+- **Summary**: Checked 182 repos, updated 183, +659083 -0 declarations, 1 errors
